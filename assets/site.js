@@ -1,8 +1,8 @@
 /* Bjarkan site: motion + quote form.
-   ENDPOINT is the Google Apps Script web app URL (see form-backend/README.md).
+   ENDPOINT is the Google Apps Script web app "bjarkan.com form" owned by miks@bjarkan.com (source: _form-backend/Code.gs).
    Empty = the form falls back to opening the visitor's mail program. */
 (function () {
-  var ENDPOINT = "";
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxIQPuwk-dmBGU5bZDyybwu-3VOdw3UUrqohujHeZ3lWWAj0F_nrmpmCDoxJ3Z-TfPn/exec";
   var EMAIL = "info@bjarkan.com";
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var root = document.documentElement;
