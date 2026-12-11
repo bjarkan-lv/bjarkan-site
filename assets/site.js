@@ -74,54 +74,45 @@
     moveInd(best);
   }
 
-  /* Image bands drift slower than the page */
-  var bands = [].slice.call(document.querySelectorAll(".band img"));
-  function paintBands() {
-    if (reduce) return;
-    var vh = window.innerHeight;
-    bands.forEach(function (img) {
-      var r = img.parentNode.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > vh) return;
-      var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1..1
-      img.style.transform = "translateY(" + (p * 9).toFixed(2) + "%)";
-    });
-  }
-
   var ticking = false;
   function onScroll() {
     if (ticking) return; ticking = true;
-    requestAnimationFrame(function () { paintLit(); paintBands(); if (pill) pickSection(); ticking = false; });
+    requestAnimationFrame(function () { paintLit(); if (pill) pickSection(); ticking = false; });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", function () { current = null; onScroll(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { current = null; onScroll(); });
   onScroll();
 
-  /* 5. Weld seam across the hero: the torch travels, the bead cools behind it */
-  var bead = document.querySelector(".seam-bead"), head = document.querySelector(".seam-head"), seamBox = document.querySelector(".seam");
-  if (bead && head) {
-    if (reduce) { bead.setAttribute("x2", "1000"); }
+  /* 5. Hero drawing: the tool runs the toolpath, then probe readings appear */
+  var tp = document.querySelector(".tp-run"), tool = document.querySelector(".tool");
+  var marks = [].slice.call(document.querySelectorAll(".hero-art .pm"));
+  if (tp && tool && tp.getTotalLength) {
+    var L = tp.getTotalLength();
+    tp.style.strokeDasharray = L + " " + L;
+    if (reduce) { tp.style.strokeDashoffset = 0; marks.forEach(function (m) { m.classList.add("on"); }); }
     else {
-      var WELD = 5200, HOLD = 1800, FADE = 700, CYCLE = WELD + HOLD + FADE, start = null;
-      var seam = function (t) {
-        if (!start) start = t + 900;
-        var k = Math.max(0, t - start) % CYCLE;
-        if (k < WELD) {
-          var p = k / WELD;
-          bead.setAttribute("x2", (p * 1000).toFixed(1));
-          bead.style.opacity = 1;
-          head.style.left = (p * 100) + "%";
-          head.style.setProperty("--trail", Math.min(140, p * seamBox.offsetWidth) + "px");
-          var fadeIn = Math.min(1, k / 250);
-          head.style.opacity = t < start ? 0 : fadeIn * (0.75 + Math.random() * 0.25);
+      var RUN = 9000, HOLD = 3200, FADE = 900, CYCLE = RUN + HOLD + FADE, t0 = null;
+      var cut = function (t) {
+        if (!t0) t0 = t + 1100;
+        var k = Math.max(0, t - t0) % CYCLE;
+        if (k < RUN) {
+          var p = k / RUN, pt = tp.getPointAtLength(p * L);
+          tp.style.strokeDashoffset = L * (1 - p);
+          tp.style.opacity = 1;
+          tool.setAttribute("cx", pt.x); tool.setAttribute("cy", pt.y);
+          tool.style.opacity = t < t0 ? 0 : 0.8 + Math.random() * 0.2;
+          marks.forEach(function (m) { m.classList.toggle("on", p >= parseFloat(m.getAttribute("data-at"))); });
         } else {
-          bead.setAttribute("x2", "1000");
-          head.style.opacity = 0;
-          bead.style.opacity = k < WELD + HOLD ? 1 : 1 - (k - WELD - HOLD) / FADE;
+          tp.style.strokeDashoffset = 0;
+          tool.style.opacity = 0;
+          var f = k < RUN + HOLD ? 1 : 1 - (k - RUN - HOLD) / FADE;
+          tp.style.opacity = f;
+          marks.forEach(function (m) { m.classList.toggle("on", f > 0.5); });
         }
-        requestAnimationFrame(seam);
+        requestAnimationFrame(cut);
       };
-      requestAnimationFrame(seam);
+      requestAnimationFrame(cut);
     }
   }
 
