@@ -15,7 +15,7 @@
 <meta property="og:description" content="CNC-milled aluminium parts for drone, defence and machine builders. Every part measured, the report ships with the parts.">
 <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
 <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=19">
+<link rel="stylesheet" href="/assets/site.css?v=23">
 </head>
 <body id="top">
 <header class="bar">
@@ -34,38 +34,29 @@
   <button class="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"></button>
 </header>
 <main>
-<div class="story">
+
 <div class="work">
   <figure class="drawing">
-    <canvas id="part-drawing" aria-label="Scroll to see the machining sequence. Machined aluminium mounting plate. Drag horizontally or use the arrow keys to rotate." tabindex="0"></canvas>
+    <canvas id="part-drawing" aria-label="Machined aluminium mounting plate. Drag horizontally or use the arrow keys to rotate." tabindex="0"></canvas>
     <input type="range" class="scrub" min="0" max="1000" value="0" aria-label="Machining progress">
     <figcaption>
-      <span>Sample part 0412 / Al 6082</span>
       <span class="operation"></span>
-      <button class="view">Top view</button>
+      <button class="replay" hidden>Replay</button>
     </figcaption>
   </figure>
   <div class="copy">
+    <h1>Precision CNC milling in Latvia</h1>
     <div class="messages">
-      <div class="message" aria-hidden="false">
-        <h1>Precision CNC milling in Latvia.</h1>
-        <p>We’re setting up our first cell to mill aluminium housings, brackets and plates to your drawings.</p>
-      </div>
-      <div class="message" aria-hidden="true">
-        <h2>Which dimensions matter most?</h2>
-        <p>Send a STEP model and a drawing with critical tolerances marked. Include the alloy, batch size and how often you’ll reorder.</p>
-      </div>
-      <div class="message" aria-hidden="true">
-        <h2>How does the part measure up?</h2>
-        <p>This drawing calls for a 42 ±0.02 mm bore. The sample report shows 42.007 mm, alongside the other dimensions checked.</p>
-      </div>
+      <p class="message" aria-hidden="false">We’re setting up our first cell to mill aluminium housings, brackets and plates to your drawings.</p>
+      <p class="message" aria-hidden="true">For a quote, send your STEP model and drawing with critical tolerances. Include the alloy and batch size.</p>
+      <p class="message" aria-hidden="true">The drawing specifies a 42 ±0.02 mm bore. See the measured diameter and other critical dimensions in the sample report.</p>
     </div>
     <div class="actions">
-      <a class="action" href="#contact">Discuss a part ↗</a>
+      <a class="action" href="#contact">Discuss a part <span aria-hidden="true">↗</span></a>
+      <a class="action" href="#quality">Quality <span aria-hidden="true">↓</span></a>
     </div>
   </div>
-  <a class="skip" href="#quality">Skip animation <span aria-hidden="true">↓</span></a>
-</div>
+
 </div>
 <section id="quality" tabindex="-1">
   <div>
@@ -152,6 +143,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=20" defer></script>
+<script src="/assets/site.js?v=23" defer></script>
 </body>
 </html>

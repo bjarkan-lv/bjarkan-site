@@ -156,17 +156,7 @@ export function programForPart(lv: boolean) {
       2,
     );
   }
-  // End the opening on the first return to the outside edge of the stock.
-  const face = cuts[0];
-  const turn = face.points.findIndex(([x], index) => index > 0 && x === 76);
-  if (turn < 0) throw new Error("Facing path has no return to the right edge");
-  const sweep = face.lengths[turn] / face.lengths[face.lengths.length - 1];
-  const firstPass =
-    (face.duration *
-      (plungeFraction + sweep * (1 - plungeFraction - retractFraction))) /
-    (2 * midpointTime);
   return {
-    firstPass,
     cuts,
     midpointIndex,
     midpointTime,
@@ -233,7 +223,7 @@ export function machine(
     top: number;
     bottom: number;
   }[] = [];
-  // Give each scroll half the timeline regardless of the number of cuts.
+  // Give each group half the timeline regardless of the number of cuts.
   let time =
     progress <= 0.5
       ? progress * 2 * midpointTime

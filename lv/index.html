@@ -16,7 +16,7 @@
 <meta property="og:description" content="Ar CNC frēzētas alumīnija detaļas dronu, aizsardzības un iekārtu ražotājiem. Katra detaļa izmērīta, mērījumu atskaite nāk līdzi detaļām.">
 <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
 <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=19">
+<link rel="stylesheet" href="/assets/site.css?v=23">
 </head>
 <body id="top">
 <header class="bar">
@@ -35,38 +35,29 @@
   <button class="menu" aria-label="Izvēlne" aria-controls="links" aria-expanded="false"></button>
 </header>
 <main>
-<div class="story">
+
 <div class="work">
   <figure class="drawing">
-    <canvas id="part-drawing" aria-label="Ritiniet, lai redzētu frēzēšanu. Frēzēta alumīnija stiprinājuma plāksne. Velciet horizontāli vai izmantojiet bulttaustiņus, lai pagrieztu." tabindex="0"></canvas>
+    <canvas id="part-drawing" aria-label="Frēzēta alumīnija stiprinājuma plāksne. Velciet horizontāli vai izmantojiet bulttaustiņus, lai pagrieztu." tabindex="0"></canvas>
     <input type="range" class="scrub" min="0" max="1000" value="0" aria-label="Frēzēšanas gaita">
     <figcaption>
-      <span>Paraugs 0412 / Al 6082</span>
       <span class="operation"></span>
-      <button class="view">Skats no augšas</button>
+      <button class="replay" hidden>Atkārtot</button>
     </figcaption>
   </figure>
   <div class="copy">
+    <h1>Precīza CNC frēzēšana Latvijā</h1>
     <div class="messages">
-      <div class="message" aria-hidden="false">
-        <h1>Precīza CNC frēzēšana Latvijā.</h1>
-        <p>Latvijā veidojam pirmo ražošanas šūnu alumīnija korpusu, kronšteinu un plākšņu frēzēšanai pēc jūsu rasējumiem.</p>
-      </div>
-      <div class="message" aria-hidden="true">
-        <h2>Kuri izmēri ir kritiski?</h2>
-        <p>Atsūtiet STEP modeli un rasējumu ar pielaidēm. Norādiet sakausējumu, partijas lielumu un pasūtījumu biežumu.</p>
-      </div>
-      <div class="message" aria-hidden="true">
-        <h2>Kā pārbaudīt atbilstību?</h2>
-        <p>Piemērā urbuma diametrs ir 42 ±0,02 mm. Atskaitē redzams mērījums 42,007 mm un pārējie pārbaudītie izmēri.</p>
-      </div>
+      <p class="message" aria-hidden="false">Latvijā veidojam pirmo ražošanas šūnu alumīnija korpusu, kronšteinu un plākšņu frēzēšanai pēc jūsu rasējumiem.</p>
+      <p class="message" aria-hidden="true">Cenas aprēķinam atsūtiet STEP modeli un rasējumu ar pielaidēm. Norādiet sakausējumu un partijas lielumu.</p>
+      <p class="message" aria-hidden="true">Rasējumā norādītais urbuma diametrs ir 42 ±0,02 mm. Atskaites paraugā redzams mērījums — 42,007 mm.</p>
     </div>
     <div class="actions">
-      <a class="action" href="#contact">Apspriest detaļu ↗</a>
+      <a class="action" href="#contact">Apspriest detaļu <span aria-hidden="true">↗</span></a>
+      <a class="action" href="#quality">Kvalitāte <span aria-hidden="true">↓</span></a>
     </div>
   </div>
-  <a class="skip" href="#quality">Izlaist animāciju <span aria-hidden="true">↓</span></a>
-</div>
+
 </div>
 <section id="quality" tabindex="-1">
   <div>
@@ -153,6 +144,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=20" defer></script>
+<script src="/assets/site.js?v=23" defer></script>
 </body>
 </html>
