@@ -14,89 +14,70 @@
 <meta property="og:title" content="Bjarkan: precision CNC machining of aluminium parts">
 <meta property="og:description" content="CNC-milled aluminium parts for drone, defence and machine builders. Every part measured, the report ships with the parts.">
 <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=19">
 </head>
-<body>
-
+<body id="top">
 <header class="bar">
   <a class="logo" href="#top" aria-label="Bjarkan home">
     <svg viewBox="2.5 -0.15 18.4 26.3" aria-hidden="true"><path d="M4 24V2L17 6.5L4 13L17 19.5Z"/></svg>
     <span>Bjarkan</span>
   </a>
-  <nav class="pill" aria-label="Primary">
-    <span class="pill-ind" aria-hidden="true"></span>
-    <a href="#top" data-sec="top">Bjarkan</a>
-    <a href="#how" data-sec="how">Process</a>
-    <a href="#contact" data-sec="contact">Contact</a>
+  <nav id="links" aria-label="Primary">
+    <a href="#quality">Quality</a>
+    <a href="#what">Capabilities</a>
+    <a href="#how">Process</a>
+    <a href="#contact">Contact</a>
   </nav>
   <div class="langs"><span aria-current="true">EN</span><a href="/lv/" hreflang="lv" lang="lv">LV</a></div>
+  <a class="mail" href="mailto:info@bjarkan.com">info@bjarkan.com ↗</a>
+  <button class="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"></button>
 </header>
-
 <main>
-<section id="top" class="hero">
-  <div class="grid-bg" aria-hidden="true"></div>
-  <div class="hero-art" aria-hidden="true">
-    <svg viewBox="40 20 560 390">
-      <g class="dims">
-        <line x1="80" y1="384" x2="520" y2="384"/><line x1="80" y1="372" x2="80" y2="392"/><line x1="520" y1="372" x2="520" y2="392"/>
-        <text x="300" y="402" text-anchor="middle">440.00</text>
-        <line x1="548" y1="60" x2="548" y2="360"/><line x1="536" y1="60" x2="556" y2="60"/><line x1="536" y1="360" x2="556" y2="360"/>
-        <text x="566" y="214" text-anchor="middle" transform="rotate(90 566 214)">300.00</text>
-      </g>
-      <g class="part">
-        <path d="M98 60H502A18 18 0 0 1 520 78V342A18 18 0 0 1 502 360H98A18 18 0 0 1 80 342V78A18 18 0 0 1 98 60Z"/>
-        <path d="M144 110H316A14 14 0 0 1 330 124V296A14 14 0 0 1 316 310H144A14 14 0 0 1 130 296V124A14 14 0 0 1 144 110Z"/>
-        <circle cx="430" cy="160" r="46"/>
-        <path d="M400 248H470A12 12 0 0 1 470 272H400A12 12 0 0 1 400 248Z"/>
-        <circle cx="110" cy="90" r="8"/><circle cx="490" cy="90" r="8"/><circle cx="110" cy="330" r="8"/><circle cx="490" cy="330" r="8"/>
-      </g>
-      <path class="tp-run" d="M144 110H316A14 14 0 0 1 330 124V296A14 14 0 0 1 316 310H144A14 14 0 0 1 130 296V124A14 14 0 0 1 144 110ZM476 160A46 46 0 1 1 384 160A46 46 0 1 1 476 160ZM400 248H470A12 12 0 0 1 470 272H400A12 12 0 0 1 400 248ZM98 60H502A18 18 0 0 1 520 78V342A18 18 0 0 1 502 360H98A18 18 0 0 1 80 342V78A18 18 0 0 1 98 60Z"/>
-      <circle class="tool" r="4" cx="144" cy="110"/>
-      <g class="pm" data-at=".30"><circle cx="230" cy="210" r="2.5"/><text x="238" y="214">8.006 / 8.00 ±0.02</text></g>
-      <g class="pm" data-at=".52"><circle cx="430" cy="114" r="2.5"/><text x="440" y="104">Ø92.004</text></g>
-      <g class="pm" data-at=".62"><circle cx="435" cy="248" r="2.5"/><text x="400" y="292">24.011</text></g>
-      <g class="pm" data-at=".99"><circle cx="300" cy="60" r="2.5"/><text x="300" y="48" text-anchor="middle">flatness 0.008</text></g>
-    </svg>
-  </div>
-
-  <div class="wrap">
-    <p class="tag" data-scramble>[ Setting up the first cell · taking first enquiries ]</p>
-    <h1>
-      <span class="ln"><span>Precision CNC machining</span></span>
-      <span class="ln"><span>for aluminium parts.</span></span>
-    </h1>
-    <p class="sub">Milled aluminium parts for drone, defence and machine builders in the Baltics and the Nordics. Every part is measured, and the data ships with it.</p>
-    <a class="cta" href="#contact"><span class="br" aria-hidden="true"></span>Get a price</a>
-  </div>
-  <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
-</section>
-
-<section id="what" class="sec">
-  <div class="wrap">
-    <p class="label" data-scramble>[01] What we do</p>
-    <div class="lit-block">
-      <p class="lit">We mill precision aluminium parts on CNC machines.</p>
-      <p class="lit">Housings, brackets, plates, mounts, frames.</p>
-      <p class="lit">Every part is probed in the machine.</p>
-      <p class="lit">Every batch is checked on a coordinate measuring machine.</p>
-      <p class="lit">The measurement report ships with the parts.</p>
+<div class="story">
+<div class="work">
+  <figure class="drawing">
+    <canvas id="part-drawing" aria-label="Scroll to see the machining sequence. Machined aluminium mounting plate. Drag horizontally or use the arrow keys to rotate." tabindex="0"></canvas>
+    <input type="range" class="scrub" min="0" max="1000" value="0" aria-label="Machining progress">
+    <figcaption>
+      <span>Sample part 0412 / Al 6082</span>
+      <span class="operation"></span>
+      <button class="view">Top view</button>
+    </figcaption>
+  </figure>
+  <div class="copy">
+    <div class="messages">
+      <div class="message" aria-hidden="false">
+        <h1>Precision CNC milling in Latvia.</h1>
+        <p>We’re setting up our first cell to mill aluminium housings, brackets and plates to your drawings.</p>
+      </div>
+      <div class="message" aria-hidden="true">
+        <h2>Which dimensions matter most?</h2>
+        <p>Send a STEP model and a drawing with critical tolerances marked. Include the alloy, batch size and how often you’ll reorder.</p>
+      </div>
+      <div class="message" aria-hidden="true">
+        <h2>How does the part measure up?</h2>
+        <p>This drawing calls for a 42 ±0.02 mm bore. The sample report shows 42.007 mm, alongside the other dimensions checked.</p>
+      </div>
     </div>
-    <p class="mono-para rv">Bjarkan is a machining shop built around data. The CNC machine, the probe inside it and a coordinate measuring machine in a temperature-stable room all write to one record per part. Corrections go back to the machine, so accuracy comes from measurement, not from one person's feel. We start with one 3-axis cell in Latvia and copy it as orders grow.</p>
+    <div class="actions">
+      <a class="action" href="#contact">Discuss a part ↗</a>
+    </div>
   </div>
-</section>
-
-<section class="proof" aria-label="Example measurement report">
-  <div class="wrap">
-    <p class="band-cap rv"><span class="tag">[ Every part on record ]</span>Measured,<br>not assumed.</p>
-    <figure class="report rv">
-      <figcaption>Example · CMM report · part 0412, batch 17</figcaption>
+  <a class="skip" href="#quality">Skip animation <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<section id="quality" tabindex="-1">
+  <div>
+    <h2>Quality</h2>
+    <p>An in-machine probe checks each part. For every batch, a coordinate measuring machine (CMM) verifies the dimensions you mark on your drawing.</p>
+  </div>
+  <figure class="report">
+      <figcaption>Example · CMM report · part 0412, batch 17 · mm</figcaption>
       <table>
         <thead><tr><th>Feature</th><th>Nominal</th><th>Tolerance</th><th>Measured</th><th aria-label="OK"></th></tr></thead>
         <tbody>
-          <tr><td>A · bore Ø12 H7</td><td>12.000</td><td>+0.018 / 0</td><td>12.007</td><td class="ok">✓</td></tr>
+          <tr><td>A · bore Ø42</td><td>42.000</td><td>±0.020</td><td>42.007</td><td class="ok">✓</td></tr>
           <tr><td>B · pocket depth</td><td>8.00</td><td>±0.02</td><td>8.006</td><td class="ok">✓</td></tr>
           <tr><td>C · slot width</td><td>24.00</td><td>±0.02</td><td>24.011</td><td class="ok">✓</td></tr>
           <tr><td>D · flatness, top face</td><td>—</td><td>0.02</td><td>0.008</td><td class="ok">✓</td></tr>
@@ -105,24 +86,13 @@
       </table>
       <p class="rep-foot">Sample layout. Real reports cover the dimensions you mark on your drawing.</p>
     </figure>
-  </div>
 </section>
-
-<section id="how" class="sec">
-  <div class="wrap">
-    <svg class="series-mark rv" viewBox="17 17 86 86" aria-hidden="true"><rect x="24" y="24" width="44" height="44" style="stroke:#5f656b"/><rect x="38" y="38" width="44" height="44" style="stroke:#c9cdd1"/><rect x="52" y="52" width="44" height="44" style="stroke:var(--arc)"/></svg>
-    <p class="label" data-scramble>[02] Process</p>
-    <p class="statement rv">Send a model. Get a price per piece within one working day.</p>
-    <ol class="cols4">
-      <li class="rv"><span class="n">02.1</span><h3>Model</h3><p>STEP plus a drawing with tolerances, the material, the quantity and how often it repeats.</p></li>
-      <li class="rv"><span class="n">02.2</span><h3>Price</h3><p>A price per piece and a delivery date.</p></li>
-      <li class="rv"><span class="n">02.3</span><h3>First article</h3><p>We machine the first pieces, measure them on the CMM and send you the report. The series starts on your approval.</p></li>
-      <li class="rv"><span class="n">02.4</span><h3>Series</h3><p>Every part probed in the machine, every batch checked on the CMM. Parts ship with the report.</p></li>
-    </ol>
-
-    <div class="scope rv">
-      <p class="label small">First cell</p>
-      <dl>
+<section id="what">
+  <div>
+    <h2>Capabilities</h2>
+    <p>We’re setting up our first 3-axis machining cell in Latvia and taking enquiries for housings, brackets, plates, mounts and frames.</p>
+  </div>
+  <dl>
         <div><dt>Material</dt><dd>Aluminium alloys: 6082, 6061, 7075, 5083</dd></div>
         <div><dt>Process</dt><dd>3-axis CNC milling, several sides by re-clamping</dd></div>
         <div><dt>Part size</dt><dd>Small and medium parts. Send the model and we confirm it fits.</dd></div>
@@ -131,24 +101,25 @@
         <div><dt>Batches</dt><dd>From one prototype to series, ideally orders that repeat</dd></div>
         <div><dt>Something else?</dt><dd>Steel, plastics or 5-axis parts: send them anyway. What customers ask for decides what we add next.</dd></div>
       </dl>
-    </div>
-  </div>
 </section>
-
-<section id="contact" class="sec">
-  <div class="wrap">
-    <p class="label" data-scramble>[03] Contact</p>
-    <div class="rows">
-      <a class="row" href="#rfq" data-topic="price"><span class="n">#1</span><span class="t">Price for a part</span><span class="d">Model in, price per piece out.</span><span class="ar" aria-hidden="true">→</span></a>
-      <a class="row" href="#rfq" data-topic="partner"><span class="n">#2</span><span class="t">Suppliers / partners</span><span class="d">Material, anodising, coating, logistics.</span><span class="ar" aria-hidden="true">→</span></a>
-    </div>
-
-    <form id="rfq" class="form rv" novalidate
-          data-subject="Request:"
+<section id="how">
+  <h2>Process</h2>
+    <ol>
+      <li><span class="n">01</span><h3>Model</h3><p>STEP plus a drawing with tolerances, the material, the quantity and how often it repeats.</p></li>
+      <li><span class="n">02</span><h3>Price</h3><p>We quote a unit price and delivery date within one working day.</p></li>
+      <li><span class="n">03</span><h3>First article</h3><p>We machine the first pieces, measure them on the CMM and send you the report. The series starts on your approval.</p></li>
+      <li><span class="n">04</span><h3>Series</h3><p>Every part probed in the machine, every batch checked on the CMM. Parts ship with the report.</p></li>
+    </ol>
+</section>
+<section id="contact">
+  <div>
+    <h2>Contact</h2>
+    <p>Tell us about your part, material and quantity. Email your STEP file and drawing to <a href="mailto:info@bjarkan.com">info@bjarkan.com</a>.</p>
+  </div>
+  <form id="rfq" class="form" novalidate
           data-msg-invalid="Please fill in the required fields and tick the consent box."
           data-msg-ok="Thank you. We'll reply within one working day."
-          data-msg-fail="Sending failed. Please write to info@bjarkan.com."
-          data-msg-mailto="Your email program opened with the message ready: just press send.">
+          data-msg-fail="Sending failed. Please write to info@bjarkan.com.">
       <fieldset class="topics">
         <legend>Topic</legend>
         <label><input type="radio" name="topic" value="price" checked><span>Price for a part</span></label>
@@ -163,13 +134,11 @@
       <label>Message<textarea name="part" rows="4" required placeholder="E.g. drone motor mount, 6082-T6, 120 pcs every two months, bores ±0.02"></textarea></label>
       <label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted about this request. We use the data only to answer it.</span></label>
       <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <div class="send"><button class="cta" type="submit"><span class="br" aria-hidden="true"></span>Send</button><p>Prefer email? <a href="mailto:info@bjarkan.com">info@bjarkan.com</a></p></div>
+      <div class="send"><button class="cta" type="submit">Send</button></div>
       <div class="msg" id="msg" role="status"></div>
     </form>
-  </div>
 </section>
 </main>
-
 <footer class="foot">
   <div class="wrap">
     <div>
@@ -183,6 +152,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=20" defer></script>
 </body>
 </html>

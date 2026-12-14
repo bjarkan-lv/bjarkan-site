@@ -15,89 +15,70 @@
 <meta property="og:title" content="Bjarkan: precīza alumīnija detaļu CNC apstrāde">
 <meta property="og:description" content="Ar CNC frēzētas alumīnija detaļas dronu, aizsardzības un iekārtu ražotājiem. Katra detaļa izmērīta, mērījumu atskaite nāk līdzi detaļām.">
 <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=19">
 </head>
-<body>
-
+<body id="top">
 <header class="bar">
   <a class="logo" href="#top" aria-label="Bjarkan sākums">
     <svg viewBox="2.5 -0.15 18.4 26.3" aria-hidden="true"><path d="M4 24V2L17 6.5L4 13L17 19.5Z"/></svg>
     <span>Bjarkan</span>
   </a>
-  <nav class="pill" aria-label="Galvenā navigācija">
-    <span class="pill-ind" aria-hidden="true"></span>
-    <a href="#top" data-sec="top">Bjarkan</a>
-    <a href="#how" data-sec="how">Process</a>
-    <a href="#contact" data-sec="contact">Kontakti</a>
+  <nav id="links" aria-label="Navigācija">
+    <a href="#quality">Kvalitāte</a>
+    <a href="#what">Iespējas</a>
+    <a href="#how">Process</a>
+    <a href="#contact">Kontakti</a>
   </nav>
   <div class="langs"><a href="/" hreflang="en" lang="en">EN</a><span aria-current="true">LV</span></div>
+  <a class="mail" href="mailto:info@bjarkan.com">info@bjarkan.com ↗</a>
+  <button class="menu" aria-label="Izvēlne" aria-controls="links" aria-expanded="false"></button>
 </header>
-
 <main>
-<section id="top" class="hero">
-  <div class="grid-bg" aria-hidden="true"></div>
-  <div class="hero-art" aria-hidden="true">
-    <svg viewBox="40 20 560 390">
-      <g class="dims">
-        <line x1="80" y1="384" x2="520" y2="384"/><line x1="80" y1="372" x2="80" y2="392"/><line x1="520" y1="372" x2="520" y2="392"/>
-        <text x="300" y="402" text-anchor="middle">440,00</text>
-        <line x1="548" y1="60" x2="548" y2="360"/><line x1="536" y1="60" x2="556" y2="60"/><line x1="536" y1="360" x2="556" y2="360"/>
-        <text x="566" y="214" text-anchor="middle" transform="rotate(90 566 214)">300,00</text>
-      </g>
-      <g class="part">
-        <path d="M98 60H502A18 18 0 0 1 520 78V342A18 18 0 0 1 502 360H98A18 18 0 0 1 80 342V78A18 18 0 0 1 98 60Z"/>
-        <path d="M144 110H316A14 14 0 0 1 330 124V296A14 14 0 0 1 316 310H144A14 14 0 0 1 130 296V124A14 14 0 0 1 144 110Z"/>
-        <circle cx="430" cy="160" r="46"/>
-        <path d="M400 248H470A12 12 0 0 1 470 272H400A12 12 0 0 1 400 248Z"/>
-        <circle cx="110" cy="90" r="8"/><circle cx="490" cy="90" r="8"/><circle cx="110" cy="330" r="8"/><circle cx="490" cy="330" r="8"/>
-      </g>
-      <path class="tp-run" d="M144 110H316A14 14 0 0 1 330 124V296A14 14 0 0 1 316 310H144A14 14 0 0 1 130 296V124A14 14 0 0 1 144 110ZM476 160A46 46 0 1 1 384 160A46 46 0 1 1 476 160ZM400 248H470A12 12 0 0 1 470 272H400A12 12 0 0 1 400 248ZM98 60H502A18 18 0 0 1 520 78V342A18 18 0 0 1 502 360H98A18 18 0 0 1 80 342V78A18 18 0 0 1 98 60Z"/>
-      <circle class="tool" r="4" cx="144" cy="110"/>
-      <g class="pm" data-at=".30"><circle cx="230" cy="210" r="2.5"/><text x="238" y="214">8,006 / 8,00 ±0,02</text></g>
-      <g class="pm" data-at=".52"><circle cx="430" cy="114" r="2.5"/><text x="440" y="104">Ø92,004</text></g>
-      <g class="pm" data-at=".62"><circle cx="435" cy="248" r="2.5"/><text x="400" y="292">24,011</text></g>
-      <g class="pm" data-at=".99"><circle cx="300" cy="60" r="2.5"/><text x="300" y="48" text-anchor="middle">plakanums 0,008</text></g>
-    </svg>
-  </div>
-
-  <div class="wrap">
-    <p class="tag" data-scramble>[ Uzstādām pirmo šūnu · pieņemam pirmos pieprasījumus ]</p>
-    <h1>
-      <span class="ln"><span>Precīza CNC apstrāde</span></span>
-      <span class="ln"><span>alumīnija detaļām.</span></span>
-    </h1>
-    <p class="sub">Frēzētas alumīnija detaļas dronu, aizsardzības un iekārtu ražotājiem Baltijā un Ziemeļvalstīs. Katra detaļa ir izmērīta, un dati nāk tai līdzi.</p>
-    <a class="cta" href="#contact"><span class="br" aria-hidden="true"></span>Saņemt cenu</a>
-  </div>
-  <div class="scroll-hint" aria-hidden="true"><span>Ritiniet</span><i></i></div>
-</section>
-
-<section id="what" class="sec">
-  <div class="wrap">
-    <p class="label" data-scramble>[01] Ko mēs darām</p>
-    <div class="lit-block">
-      <p class="lit">Ar CNC iekārtām frēzējam precīzas alumīnija detaļas.</p>
-      <p class="lit">Korpusi, kronšteini, plātnes, stiprinājumi, rāmji.</p>
-      <p class="lit">Katru detaļu iekārtā pārbauda zonde.</p>
-      <p class="lit">Katru partiju pārbauda koordinātu mērmašīna.</p>
-      <p class="lit">Mērījumu atskaite nāk līdzi detaļām.</p>
+<div class="story">
+<div class="work">
+  <figure class="drawing">
+    <canvas id="part-drawing" aria-label="Ritiniet, lai redzētu frēzēšanu. Frēzēta alumīnija stiprinājuma plāksne. Velciet horizontāli vai izmantojiet bulttaustiņus, lai pagrieztu." tabindex="0"></canvas>
+    <input type="range" class="scrub" min="0" max="1000" value="0" aria-label="Frēzēšanas gaita">
+    <figcaption>
+      <span>Paraugs 0412 / Al 6082</span>
+      <span class="operation"></span>
+      <button class="view">Skats no augšas</button>
+    </figcaption>
+  </figure>
+  <div class="copy">
+    <div class="messages">
+      <div class="message" aria-hidden="false">
+        <h1>Precīza CNC frēzēšana Latvijā.</h1>
+        <p>Latvijā veidojam pirmo ražošanas šūnu alumīnija korpusu, kronšteinu un plākšņu frēzēšanai pēc jūsu rasējumiem.</p>
+      </div>
+      <div class="message" aria-hidden="true">
+        <h2>Kuri izmēri ir kritiski?</h2>
+        <p>Atsūtiet STEP modeli un rasējumu ar pielaidēm. Norādiet sakausējumu, partijas lielumu un pasūtījumu biežumu.</p>
+      </div>
+      <div class="message" aria-hidden="true">
+        <h2>Kā pārbaudīt atbilstību?</h2>
+        <p>Piemērā urbuma diametrs ir 42 ±0,02 mm. Atskaitē redzams mērījums 42,007 mm un pārējie pārbaudītie izmēri.</p>
+      </div>
     </div>
-    <p class="mono-para rv">Bjarkan ir mehāniskās apstrādes cehs, kas veidots ap datiem. CNC iekārta, zonde tajā un koordinātu mērmašīna termiski stabilā telpā raksta vienā ierakstā par katru detaļu. Korekcijas atgriežas iekārtā, tāpēc precizitāti nosaka mērījumi, nevis viena cilvēka izjūta. Sākam ar vienu 3 asu šūnu Latvijā un, pasūtījumiem augot, to kopējam.</p>
+    <div class="actions">
+      <a class="action" href="#contact">Apspriest detaļu ↗</a>
+    </div>
   </div>
-</section>
-
-<section class="proof" aria-label="Mērījumu atskaites piemērs">
-  <div class="wrap">
-    <p class="band-cap rv"><span class="tag">[ Katra detaļa ierakstā ]</span>Izmērīts,<br>nevis pieņemts.</p>
-    <figure class="report rv">
-      <figcaption>Piemērs · KMM atskaite · detaļa 0412, partija 17</figcaption>
+  <a class="skip" href="#quality">Izlaist animāciju <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<section id="quality" tabindex="-1">
+  <div>
+    <h2>Kvalitāte</h2>
+    <p>Zonde iekārtā pārbauda katru detaļu. Katrai partijai ar koordinātu mērmašīnu (KMM) pārbaudām rasējumā atzīmētos izmērus.</p>
+  </div>
+  <figure class="report">
+      <figcaption>Piemērs · KMM atskaite · detaļa 0412, partija 17 · mm</figcaption>
       <table>
         <thead><tr><th>Izmērs</th><th>Nominālais</th><th>Pielaide</th><th>Izmērītais</th><th aria-label="OK"></th></tr></thead>
         <tbody>
-          <tr><td>A · urbums Ø12 H7</td><td>12,000</td><td>+0,018 / 0</td><td>12,007</td><td class="ok">✓</td></tr>
+          <tr><td>A · urbums Ø42</td><td>42,000</td><td>±0,020</td><td>42,007</td><td class="ok">✓</td></tr>
           <tr><td>B · kabatas dziļums</td><td>8,00</td><td>±0,02</td><td>8,006</td><td class="ok">✓</td></tr>
           <tr><td>C · rievas platums</td><td>24,00</td><td>±0,02</td><td>24,011</td><td class="ok">✓</td></tr>
           <tr><td>D · augšējās virsmas plakanums</td><td>—</td><td>0,02</td><td>0,008</td><td class="ok">✓</td></tr>
@@ -106,24 +87,13 @@
       </table>
       <p class="rep-foot">Parauga izkārtojums. Īstā atskaite aptver izmērus, ko atzīmējat rasējumā.</p>
     </figure>
-  </div>
 </section>
-
-<section id="how" class="sec">
-  <div class="wrap">
-    <svg class="series-mark rv" viewBox="17 17 86 86" aria-hidden="true"><rect x="24" y="24" width="44" height="44" style="stroke:#5f656b"/><rect x="38" y="38" width="44" height="44" style="stroke:#c9cdd1"/><rect x="52" y="52" width="44" height="44" style="stroke:var(--arc)"/></svg>
-    <p class="label" data-scramble>[02] Process</p>
-    <p class="statement rv">Atsūtiet modeli. Vienas darba dienas laikā saņemiet cenu par gabalu.</p>
-    <ol class="cols4">
-      <li class="rv"><span class="n">02.1</span><h3>Modelis</h3><p>STEP un rasējums ar pielaidēm, materiāls, daudzums un tas, cik bieži pasūtījums atkārtojas.</p></li>
-      <li class="rv"><span class="n">02.2</span><h3>Cena</h3><p>Cena par gabalu un piegādes termiņš.</p></li>
-      <li class="rv"><span class="n">02.3</span><h3>Pirmais gabals</h3><p>Izfrēzējam pirmās detaļas, izmērām tās ar koordinātu mērmašīnu un nosūtām jums atskaiti. Sērija sākas pēc jūsu apstiprinājuma.</p></li>
-      <li class="rv"><span class="n">02.4</span><h3>Sērija</h3><p>Katru detaļu iekārtā pārbauda zonde, katru partiju pārbauda mērmašīna. Detaļas aiziet kopā ar atskaiti.</p></li>
-    </ol>
-
-    <div class="scope rv">
-      <p class="label small">Pirmā šūna</p>
-      <dl>
+<section id="what">
+  <div>
+    <h2>Iespējas</h2>
+    <p>Latvijā iekārtojam pirmo trīs asu frēzēšanas šūnu un pieņemam cenu pieprasījumus korpusiem, kronšteiniem, plātnēm, stiprinājumiem un rāmjiem.</p>
+  </div>
+  <dl>
         <div><dt>Materiāls</dt><dd>Alumīnija sakausējumi: 6082, 6061, 7075, 5083</dd></div>
         <div><dt>Process</dt><dd>3 asu CNC frēzēšana, vairākas puses ar pārstiprināšanu</dd></div>
         <div><dt>Detaļas izmērs</dt><dd>Mazas un vidējas detaļas. Atsūtiet modeli, un mēs apstiprināsim, ka tā der.</dd></div>
@@ -132,24 +102,25 @@
         <div><dt>Partijas</dt><dd>No viena prototipa līdz sērijām, vislabāk pasūtījumi, kas atkārtojas</dd></div>
         <div><dt>Kas cits?</dt><dd>Tērauds, plastmasas vai 5 asu detaļas: sūtiet tik un tā. Ko klienti prasa, to pievienosim nākamo.</dd></div>
       </dl>
-    </div>
-  </div>
 </section>
-
-<section id="contact" class="sec">
-  <div class="wrap">
-    <p class="label" data-scramble>[03] Kontakti</p>
-    <div class="rows">
-      <a class="row" href="#rfq" data-topic="price"><span class="n">#1</span><span class="t">Cena detaļai</span><span class="d">Atsūtiet modeli, saņemiet cenu par gabalu.</span><span class="ar" aria-hidden="true">→</span></a>
-      <a class="row" href="#rfq" data-topic="partner"><span class="n">#2</span><span class="t">Piegādātāji / partneri</span><span class="d">Materiāls, anodēšana, pārklāšana, loģistika.</span><span class="ar" aria-hidden="true">→</span></a>
-    </div>
-
-    <form id="rfq" class="form rv" novalidate
-          data-subject="Pieprasījums:"
+<section id="how">
+  <h2>Process</h2>
+    <ol>
+      <li><span class="n">01</span><h3>Modelis</h3><p>STEP un rasējums ar pielaidēm, materiāls, daudzums un tas, cik bieži pasūtījums atkārtojas.</p></li>
+      <li><span class="n">02</span><h3>Cena</h3><p>Vienas darba dienas laikā norādām cenu par gabalu un piegādes termiņu.</p></li>
+      <li><span class="n">03</span><h3>Pirmais gabals</h3><p>Izfrēzējam pirmās detaļas, izmērām tās ar koordinātu mērmašīnu un nosūtām jums atskaiti. Sērija sākas pēc jūsu apstiprinājuma.</p></li>
+      <li><span class="n">04</span><h3>Sērija</h3><p>Katru detaļu iekārtā pārbauda zonde, katru partiju pārbauda mērmašīna. Detaļas aiziet kopā ar atskaiti.</p></li>
+    </ol>
+</section>
+<section id="contact">
+  <div>
+    <h2>Kontakti</h2>
+    <p>Aprakstiet detaļu, materiālu un daudzumu. STEP failu un rasējumu sūtiet uz <a href="mailto:info@bjarkan.com">info@bjarkan.com</a>.</p>
+  </div>
+  <form id="rfq" class="form" novalidate
           data-msg-invalid="Lūdzu, aizpildiet obligātos laukus un atzīmējiet piekrišanu."
           data-msg-ok="Paldies! Atbildēsim vienas darba dienas laikā."
-          data-msg-fail="Neizdevās nosūtīt. Lūdzu, rakstiet uz info@bjarkan.com."
-          data-msg-mailto="Atvērās jūsu e-pasta programma ar sagatavotu ziņu: atliek nospiest “Sūtīt”.">
+          data-msg-fail="Neizdevās nosūtīt. Lūdzu, rakstiet uz info@bjarkan.com.">
       <fieldset class="topics">
         <legend>Tēma</legend>
         <label><input type="radio" name="topic" value="price" checked><span>Cena detaļai</span></label>
@@ -164,13 +135,11 @@
       <label>Ziņa<textarea name="part" rows="4" required placeholder="Piem., dzinēja stiprinājums dronam, 6082-T6, 120 gab. ik pēc diviem mēnešiem, urbumi ±0,02"></textarea></label>
       <label class="consent"><input type="checkbox" name="consent" required><span>Piekrītu, ka ar mani sazinās par šo pieprasījumu. Datus izmantojam tikai, lai uz to atbildētu.</span></label>
       <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <div class="send"><button class="cta" type="submit"><span class="br" aria-hidden="true"></span>Sūtīt</button><p>Ērtāk rakstīt e-pastu? <a href="mailto:info@bjarkan.com">info@bjarkan.com</a></p></div>
+      <div class="send"><button class="cta" type="submit">Sūtīt</button></div>
       <div class="msg" id="msg" role="status"></div>
     </form>
-  </div>
 </section>
 </main>
-
 <footer class="foot">
   <div class="wrap">
     <div>
@@ -184,6 +153,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=20" defer></script>
 </body>
 </html>

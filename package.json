@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "bun build assets/site.ts --minify --outfile assets/site.js"
+  },
+  "devDependencies": {
+    "@types/clipper-lib": "6.4.0",
+    "clipper-lib": "6.4.2"
+  }
+}
